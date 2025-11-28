@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project 2 - NGO Branding</title>
+    <style>
+        * 
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body 
+        {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* Top navigation bar */
+        .nav-bar 
+        {
+            background-color: #000;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .nav-bar a 
+        {
+            color: #ddd;
+            margin: 0 20px;
+            font-size: 14px;
+        }
+
+        .nav-bar a:hover 
+        {
+            color: #afafaf;
+        }
+
+
+        /* top grey section */
+        .top-section 
+        {
+            background-color: #ddd;
+            padding: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+        }
+
+
+        /* Left text area */
+        .text-area-left 
+        {
+            width: 40%;
+        }
+
+        /* project no. */
+        .subtitle 
+        {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .project-title 
+        {
+            font-size: 60px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        /* Right image box */
+        .image-box-right 
+        {
+            width: 350px;
+            height: 450px;
+            background-color:#1a1a1a;
+            overflow: hidden;
+            border: 15px solid #1a1a1a;
+        }
+
+        /* middle section*/
+        .middle-section 
+        {
+            background-color: #000;
+            padding: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+        }
+
+
+        /* middle img*/
+        .middle-img 
+        {
+            width: 400px;
+            height: 300px;
+            background-color: #1a1a1a;
+            overflow: hidden;
+            padding: 20px;
+        }
+
+        /* right text middle section*/
+        .text-right 
+        {
+            width: 45%;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #fff;
+        }
+
+        /* last section */
+        .last-section 
+        {
+            background-color: #ddd;
+            padding: 50px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+        }
+
+
+        /* left text last section */
+        .text-left {
+            width: 45%;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #000;
+        }
+
+        /* last box on right */
+        .right-box-last {
+            width: 350px;
+            height: 350px;
+            background-color: #1a1a1a;
+            overflow: hidden;
+        }
+
+        /* gallery section */
+        .gallery-section 
+        {
+            background-color: #1a1a1a;
+            padding: 50px;
+            color: white;
+        }
+
+        .gallery-title 
+        {
+            font-size: 50px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        /* Scrolling gallery area */
+        .gallery-scroll 
+        {
+            display: flex;
+            gap: 30px;
+            overflow-x: auto;
+            padding: 20px 0;
+        }
+
+        /* Gallery images */
+        .gallery-image 
+        {
+            min-width: 250px;
+            height: 350px;
+            background-color: #ddd;
+            border-radius: 15px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Nav bar -->
+    <nav class="nav-bar">
+        <a href="./../index.html">HOME</a>
+        <a href="./about.html">ABOUT ME</a>
+        <a href="./project.html">PROJECT 1</a>
+        <a href="./project2.html">PROJECT 2</a>
+        <a href="./project3.html">PROJECT 3</a>
+    </nav>
+
+    <!-- Top section -->
+    <div class="top-section">
+        <!-- Left text area -->
+        <div class="text-area-left">
+            <p class="subtitle">Project 2-</p>
+            <h1 class="project-title">NGO Branding</h1>
+        </div>
+
+        <!-- Right image box top -->
+        <div class="image-box-right">
+            <img src="ngo-logo.png" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+    </div>
+
+    <!-- middle section -->
+    <div class="middle-section">
+        <div class="middle-img">
+            <img src="ngo full.png" alt="" style="width: 100%; height: 100%; object-fit: cover;border-radius: 20px;">
+        </div>
+
+        <!-- Text area on right -->
+        <div class="text-right">
+            <p>
+                This project has a NGO rebranded, where our group redesigned Oxfam’s 
+                identity using Demeter, the Greek goddess of agriculture, as the central 
+                symbol. This choice connects to Oxfam’s origins in Greek famine relief 
+                during WWII and reflects themes of nourishment, growth, and renewal. 
+            </p>
+        </div>
+    </div>
+
+    <!-- Third section - text left, image right -->
+    <div class="last-section">
+        <!-- Text area on left -->
+        <div class="text-left">
+            <p>
+                The concept is based on the idea that during difficult times, people 
+                look for hope or something greater for support. We wanted the identity 
+                to reflect that feeling, the need for guidance, stability, and the 
+                belief that things can improve. Using Demeter as the symbol shows 
+                Oxfam as a source of help and strength for communities. The visuals 
+                use earthy colours, simple classical illustrations, and natural motifs 
+                to express care, resilience, and warmth.
+            </p>
+        </div>
+
+        <!-- Image box on right with border -->
+        <div class="right-box-last">
+            <!-- ADD YOUR BORDERED IMAGE HERE -->
+            <img src="8-8.png" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+    </div>
+
+    <div class="gallery-section">
+        <h2 class="gallery-title">Gallery</h2>
+        
+        <!-- Scrolling gallery area -->
+        <div class="gallery-scroll">
+            <!-- image 1 -->
+            <div class="gallery-image">
+                <img src="p1.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!-- image 2 -->
+            <div class="gallery-image">
+                <img src="p2.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!-- image 3 -->
+            <div class="gallery-image">
+                <img src="p3.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!--  image 4  -->
+            <div class="gallery-image">
+                <img src="p4.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!--  image 5 -->
+            <div class="gallery-image">
+                <img src="p5.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!--  image 6 -->
+            <div class="gallery-image">
+                <img src="p6.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!--  image 7 -->
+            <div class="gallery-image">
+                <img src="p7.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

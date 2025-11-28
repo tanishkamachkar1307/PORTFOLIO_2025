@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home page- portfolio</title>
+    <style>
+        * 
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body 
+        {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* Top navigation bar */
+        .nav-bar 
+        {
+            background-color: #000;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .nav-bar a 
+        {
+            color: #ddd;
+            margin: 0 20px;
+            font-size: 14px;
+        }
+
+        .nav-bar a:hover 
+        {
+            color: #afafaf;
+        }
+
+        /* bg img*/
+        .main-page 
+        {
+            background-size: contain;
+            background-position: center;
+            min-height: 10px;
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-top: 10px;
+            flex: auto;
+        }
+        
+       
+        .page-title 
+        {
+            font-size: 48px;
+            font-weight: bold;
+            font-family: Impact, sans-serif;
+            color: #333;
+
+            
+            width: fit-content;
+            margin: 50px auto 30px auto;
+            text-align: left;
+            transform: translateX(-150px); /* moves it left to align with text */
+        }
+
+
+        /* Folder section */
+        .folder-area 
+        {
+            position: relative;
+            width: 500px;
+            height: 350px;
+            padding-left:50px;
+        }
+
+        /* Yellow folder */
+        .yellow-folder-back 
+        {
+            position: absolute;
+            width: 450px;
+            height: 250px;
+            background-color: #d4a11f;
+            border-radius: 15px;
+            bottom: 100px;
+            z-index: 1;
+        }
+
+        /* Yellow folder tab */
+        .yellow-tab 
+        {
+            position: absolute;
+            width: 180px;
+            height: 30px;
+            background-color: #d4a11f;
+            border-radius: 10px 10px 0 0;
+            left: 50px;
+            bottom: 340px; 
+            z-index: 1; 
+        }
+
+        /* Gray file rectangle */
+        .gray-file {
+            position: absolute;
+            width: 400px;
+            height: 200px;
+            background-color: #888;
+            border-radius: 10px;
+            z-index: 2;
+            transition: transform 0.3s ease;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+        }
+
+        /* project-1 */
+        .gray-file-1 
+        {
+            left: 50px;
+            bottom: 140px;
+            background-color: #888;
+        }
+
+        /* project-2*/
+        .gray-file-2 
+        {
+            left: 60px;
+            bottom: 100px;
+            background-color: #666;
+        }
+
+        /* project-3*/
+        .gray-file-3 
+        {
+            left: 70px;
+            bottom: 60px;
+            background-color: #555;
+        }
+
+        /* text title*/
+        .file-title
+        {
+            font-family: Arial, Helvetica, sans-serif;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* text content */
+        .file-content 
+        {
+            color: white;
+            font-size: 15px;
+            font-weight: lighter;
+        }
+
+        /* small img */
+        .grey-file-img
+        {
+            width: 100px;
+            height: 100px;
+            background-color: #ddd;
+        }
+
+        /* Yellow folder */
+        .yellow-file-front 
+        {
+            position: absolute;
+            width: 450px;
+            height: 150px;
+            background-color: #d4a11f;
+            border-radius: 15px;
+            left: 10;
+            bottom: 60PX;
+            z-index: 2;
+        }
+        /* rise up interaction */
+        .gray-file:hover 
+        {
+            transform: translateY(-100px);
+            cursor: pointer;
+        }
+
+        /* text + folder together */
+        .folder-area, .left-text-block 
+        {
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        
+        .center-holder 
+        {
+            text-align: center;
+            width: 100%;
+        }
+
+
+    </style>
+</head>
+<body>
+    <!-- Nav bar -->
+    <nav class="nav-bar">
+        <a href="home.html">HOME</a>
+        <a href="style_html/about.html">ABOUT ME</a>
+        <a href="style_html/project.html">PROJECT 1</a>
+        <a href="style_html/project2.html">PROJECT 2</a>
+        <a href="style_html/project3.html">PROJECT 3</a>
+    </nav>
+
+    
+    <div class="main-page">
+        <div class="main-page">
+            <img src="images/portfolio-01.jpg" style="width:100%; height: 1000px;">
+        </div>
+        <h2 class="page-title">Contents</h2>
+        
+        
+        <!-- Folder section -->
+        <div class="center-holder">
+
+    <div class="left-text-block">
+        <p style="font-size:20px; max-width:300px; text-align:left;">
+            A walkthrough of my design journey-<br>
+            typography, branding and posters.
+            <br><br>
+            Hover the files to explore.
+        </p>
+    </div>
+
+    <!-- Folder section -->
+    <div class="folder-area">
+
+            <!-- Yellow folder -->
+            <div class="yellow-folder-back"></div>
+            
+            
+            <!-- Yellow folder tab -->
+            <div class="yellow-tab"></div>
+            
+            <!-- Grey file-1 -->
+            <div class="gray-file gray-file-1">
+                <div class="file-title">Project-1</div>
+                <div class="file-content">Typography</div>
+                <div class="file-image">
+                    <img src="images/typo-1.png" alt="" style="width: 150px; height:150px; object-fit: contain; border-radius: 5px;">
+                </div>
+            </div>
+
+            <!-- Grey file-2 -->
+            <div class="gray-file gray-file-2">
+                <div class="file-title">Project-2</div>
+                <div class="file-content">Branding</div>
+                <div class="file-image">
+                    <img src="images/ngo-logo.png" alt="" style="width: 150px; height:150px; object-fit: contain; border-radius: 5px;">
+                </div>
+            </div>
+
+            <!-- Grey file-3 -->
+            <div class="gray-file gray-file-3">
+                <div class="file-title">Project-3</div>
+                <div class="file-content">Posters</div>
+                <div class="file-image">
+                    <img src="images/tara bai-1.png" alt="" style="width: 150px; height:150px; object-fit: contain; border-radius: 5px;">
+                </div>
+            </div>
+
+            <!-- yellow file front -->
+             <div class="yellow-file-front"></div>
+        </div>
+    </div>
+</body>
+</html>

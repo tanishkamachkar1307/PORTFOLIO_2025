@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>project page 1</title>
+    <style>
+        * 
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body 
+        {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* Top navigation bar */
+        .nav-bar 
+        {
+            background-color: #000;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .nav-bar a 
+        {
+            color: #ddd;
+            margin: 0 20px;
+            font-size: 14px;
+        }
+
+        .nav-bar a:hover 
+        {
+            color: #afafaf;
+        }
+
+        /* Top section */
+        .top-section 
+        {
+            background-color: #1a1a1a;
+            padding: 50px;
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            align-items: center;
+        }
+
+        /* all text */
+        .text-area 
+        {
+            width: 45%;
+            color: white;
+        }
+
+        /* project no. */
+        .subtitle 
+        {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .project-title 
+        {
+            font-size: 60px;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .description-text 
+        {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* Right image box */
+        .image-box1 
+        {
+            width: 300px;
+            height: 450px;
+            background-color: #ddd;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        /* Middle section */
+        .middle-section 
+        {
+            background-color: #ddd;
+            padding: 50px;
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+            gap: 60px;
+        }
+
+        /* Left image */
+        .image-box2 
+        {
+            width: 250px;
+            height: 300px;
+            background-color: #333;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        /* Right text */
+        .text-area-right 
+        {
+            width: 50%;
+            font-size: 14px;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        /* gallery section */
+        .gallery-section 
+        {
+            background-color: #1a1a1a;
+            padding: 50px;
+            color: white;
+        }
+
+        .gallery-title 
+        {
+            font-size: 50px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        /* Scrolling gallery area */
+        .gallery-scroll 
+        {
+            display: flex;
+            gap: 30px;
+            overflow-x: auto;
+            padding: 20px 0;
+        }
+
+        /* Gallery images */
+        .gallery-image 
+        {
+            min-width: 250px;
+            height: 350px;
+            background-color: #ddd;
+            border-radius: 15px;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- Nav bar -->
+    <nav class="nav-bar">
+        <a href="./../index.html">HOME</a>
+        <a href="./about.html">ABOUT ME</a>
+        <a href="./project.html">PROJECT 1</a>
+        <a href="./project2.html">PROJECT 2</a>
+        <a href="./project3.html">PROJECT 3</a>
+    </nav>
+    
+    <div class="top-section">
+        <!-- Left text area -->
+        <div class="text-area">
+            <p class="subtitle">Project 1-</p>
+            <h1 class="project-title">Typography</h1>
+            <p class="description-text">
+                For this calligraphy assignment based on sun signs, 
+                I chose Cancer (Karka-कर्क), my own zodiac sign, as 
+                the theme. Cancer is known for its emotional depth, 
+                intuition, and nurturing nature, so I built the 
+                composition around Sanskrit words that represent 
+                these core qualities. 
+            </p>
+        </div>
+
+        <!-- Right image box -->
+        <div class="image-box1">
+            <img src="typo.png" alt="Typography Project" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+    </div>
+
+    <!-- Middle section with image and text -->
+    <div class="middle-section">
+        <!-- Left image box -->
+        <div class="image-box2">
+            <img src="bag.png" alt="Project Detail" style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+
+        <!-- Right text area -->
+        <div class="text-area-right">
+            <p>
+                Using a structured, geometric calligraphic style, I arranged these words 
+                into a cohesive layout that captures the sensitivity and expressive energy
+                of the Cancer sign. The final design was hand-painted onto a tote bag to 
+                highlight the tactile, craft-based nature of the assignment.
+            </p>
+        </div>
+    </div>
+
+    
+    <div class="gallery-section">
+        <h2 class="gallery-title">Gallery</h2>
+        
+        <!-- Scrolling gallery area -->
+        <div class="gallery-scroll">
+            <!-- image 1 -->
+            <div class="gallery-image">
+                <img src="p1.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!-- image 2 -->
+            <div class="gallery-image">
+                <img src="p2.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!-- image 3 -->
+            <div class="gallery-image">
+                <img src="p3.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!--  image 4  -->
+            <div class="gallery-image">
+                <img src="p4.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!--  image 5 -->
+            <div class="gallery-image">
+                <img src="p5.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!--  image 6 -->
+            <div class="gallery-image">
+                <img src="p6.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
+            <!--  image 7 -->
+            <div class="gallery-image">
+                <img src="p7.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

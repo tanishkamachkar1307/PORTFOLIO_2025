@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about me page- portfolio</title>
+    <style>
+        * 
+        {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body 
+        {
+            background-color:#ddd;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* nav bar */
+        .nav-bar 
+        {
+            background-color: #000;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .nav-bar a 
+        {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+
+        .nav-bar a:hover 
+        {
+            color: #ddd;
+        }
+
+        /* Main content area */
+        .main-section 
+        {
+            display: flex;
+            padding: 50px;
+            align-items: center;
+            gap: 40px;
+        }
+
+        /* image box */
+        .img-box 
+        {
+            width: 400px;
+            height: 550px;
+            background-color: #ddd;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .img-box img { width: 100%; height: 100%; object-fit: fill; display:block; }
+
+        /* About me */
+        .Title 
+        {
+            transform: rotate(-90deg);
+            font-size: 80px;
+            font-weight: bold;
+            font-family: Impact, sans-serif;
+            margin: 0 0px;
+            pointer-events: none; 
+        }
+
+        /* Text content area */
+        .text-section 
+        {
+            flex: 1;
+            font-size: 16px;
+        }
+
+        .text-section h2 
+        {
+            margin-bottom: 15px;
+        }
+
+        /* Icons swipe area */
+        .icons-area 
+        {
+            display: flex;
+            gap: 90px;
+            margin-top: 30px;
+            align-items: center;
+        }
+
+        /* Icon stack box */
+        .icon-stack 
+        {
+            position: relative;
+            width: 150px;
+            height: 150px;
+            cursor: pointer;
+            touch-action: none; 
+            -webkit-user-select: none;
+            user-select: none;
+            z-index: 9999; 
+        }
+
+        /* icons */
+        .icon 
+        {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            background-color: #fff;
+            border: 3px solid #333;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            transition: transform 0.32s cubic-bezier(.22,.9,.25,1), opacity 0.32s ease;
+            user-select: none;
+            will-change: transform, opacity;
+            overflow: hidden;
+        }
+
+        .icon img 
+        {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            border-radius: 7px;
+            pointer-events: none;
+        }
+
+        /* SWIPED ICONS: still visible, move to the right */
+        .icon.swiped {
+            transform: translateX(220px) rotate(6deg);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        /* make them look like a stack (layers) */
+        .icon-1 { z-index: 8; left: 0px;  top: 0px;  }
+        .icon-2 { z-index: 7; left: 8px;  top: 4px;  }
+        .icon-3 { z-index: 6; left: 16px; top: 8px;  }
+        .icon-4 { z-index: 5; left: 24px; top: 12px; }
+        .icon-5 { z-index: 4; left: 32px; top: 16px; }
+        .icon-6 { z-index: 3; left: 40px; top: 20px; }
+        .icon-7 { z-index: 2; left: 48px; top: 24px; }
+
+        /* swipe arrow beside stack */
+        .swipe-arrow 
+        {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            user-select: none;
+        }
+
+        .swipe-arrow::after 
+        {
+            content: "➜";
+            font-size: 26px;
+            gap: 20px;
+        }
+        
+    </style>
+</head>
+<body>
+    <!-- Nav bar -->
+    <nav class="nav-bar">
+        <a href="./../index.html">HOME</a>
+        <a href="./about.html">ABOUT ME</a>
+        <a href="./project.html">PROJECT 1</a>
+        <a href="./project2.html">PROJECT 2</a>
+        <a href="./project3.html">PROJECT 3</a>
+    </nav>
+
+    <!-- Main content section -->
+    <div class="main-section">
+        <!-- image box -->
+        <div class="img-box">
+            <img src="me.jpg" alt="">
+        </div>
+
+        <!-- title text -->
+        <div class="Title">About me</div>
+
+        <!-- content section -->
+        <div class="text-section">
+            <h2>Hi, I'm Tanishka - a designer and artist based in Mumbai.</h2>
+            <p>
+                
+                I’m inspired by culture, everyday details, and visual storytelling. 
+                My work blends research, typography, emotion, and narrative to create 
+                designs that feel intentional and meaningful rather than decorative.
+
+                I enjoy projects where identity, history, and expression come together- 
+                whether through branding, illustration, or visual experiments. My process 
+                is hands-on and iterative: sketch, refine, question, repeat.
+
+                Outside of design, I’m usually sketching, observing things no one else notices, 
+                collecting references, or finding ideas in random moments- because everything 
+                eventually becomes part of the work.
+            </p>
+
+            <!-- Icons swipe area -->
+            <div class="icons-area">
+                
+                <div class="icon-stack" id="stack1">
+                    <div class="icon icon-1">
+                        <img src="ai.jpg" alt="">
+                    </div>
+                    <div class="icon icon-2">
+                        <img src="ps.jpg" alt="">
+                    </div>
+                    <div class="icon icon-3">
+                        <img src="id.jpg" alt="">
+                    </div>
+                    <div class="icon icon-4">
+                        <img src="ip.jpg" alt="">
+                    </div>
+                    <div class="icon icon-5">
+                        <img src="fi.jpg" alt="">
+                    </div>
+                    <div class="icon icon-6">
+                        <img src="id.jpg" alt="">
+                    </div>
+                    <div class="icon icon-7">
+                        <img src="canva.jpg" alt="">
+                    </div>
+                </div>
+
+                <!-- swipe arrow -->
+                <div class="swipe-arrow">Swipe</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Interactions (unchanged) -->
+    <script>
+        (function(){
+            function setupSwipe(stackId) {
+                const stack = document.getElementById(stackId);
+                if (!stack) return; // if missing, exit silently
+
+                let icons = Array.from(stack.querySelectorAll('.icon'));
+                if (icons.length === 0) return;
+
+                let startX = 0;
+                let currentIcon = 0;
+                let isDragging = false;
+                let active = null;
+
+                function pointerDown(e) {
+                    // only primary mouse button for mouse pointers
+                    if (e.pointerType === 'mouse' && e.button !== 0) return;
+                    if (currentIcon >= icons.length) return; // all icons swiped
+                    active = icons[currentIcon];
+                    startX = e.clientX;
+                    isDragging = true;
+                    try { stack.setPointerCapture && stack.setPointerCapture(e.pointerId); } catch (err) {}
+                    active.style.transition = 'none';
+                }
+
+                function pointerMove(e) {
+                    if (!isDragging || !active) return;
+                    const diff = e.clientX - startX;
+                    const translateX = diff > 0 ? diff : diff * 0.15;
+                    active.style.transform = `translateX(${translateX}px)`;
+                }
+
+                function pointerUp(e) {
+                    if (!isDragging || !active) return;
+                    const diff = e.clientX - startX;
+                    active.style.transition = ''; // restore transition
+                    if (diff > 100) {
+                        active.classList.add('swiped');
+                        currentIcon++;
+                    } else {
+                        active.style.transform = '';
+                    }
+                    try { stack.releasePointerCapture && stack.releasePointerCapture(e.pointerId); } catch (err) {}
+                    isDragging = false;
+                    active = null;
+                }
+
+                stack.addEventListener('pointerdown', pointerDown, { passive: true });
+                window.addEventListener('pointermove', pointerMove);
+                window.addEventListener('pointerup', pointerUp);
+                window.addEventListener('pointercancel', pointerUp);
+
+                stack._refreshIcons = function(){
+                    icons = Array.from(stack.querySelectorAll('.icon'));
+                    if (currentIcon >= icons.length) currentIcon = icons.length;
+                };
+            }
+
+            setupSwipe('stack1');
+        })();
+    </script>
+</body>
+</html>
